@@ -46,7 +46,7 @@ ElMo3D/
       index_2.csv                      clip windows of the original trials
       index_2_translated.csv           clip windows of the translated trials
       trials.csv                       one row per trial (section 6)
-      participant_information.csv      sex, age, weight, lesion location, ...
+      participant_information.csv      sex, age, weight, lesion, FAC, Tinetti POMA, TIS, ...
 ```
 
 The git repository holds the code and documentation only. The data (17 GB) is
@@ -312,7 +312,7 @@ provides no demographics). Age and weight are mean ± SD.
 | Sub-dataset | Sex (M/F) | Age (years) | Weight (kg) | Clinical details |
 |---|---|---|---|---|
 | 138H | 65/73 | 51.2 ± 19.6 (21–86) | 74.4 ± 15.1 | – |
-| 50ST | 34/16 | 64.2 ± 14.0 (19–85) | 72.0 ± 13.6 | 39 ischaemic, 11 haemorrhagic; lesion 32 right, 18 left; 53 ± 29 days post-stroke (14–139) |
+| 50ST | 34/16 | 64.2 ± 14.0 (19–85) | 72.0 ± 13.6 | 39 ischaemic, 11 haemorrhagic; lesion 32 right, 18 left; 53 ± 29 days post-stroke (14–139); median (IQR) FAC 3 (2–3), Tinetti POMA 20 (14–23), Trunk Impairment Scale 14 (12–16) |
 | 24MP | | | | – |
 | 1MPS | | | | spastic paraplegia |
 | G120 | 120/0 | 35.4 ± 12.9 (20–59) | 74.2 ± 12.5 | – |
